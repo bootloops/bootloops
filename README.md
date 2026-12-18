@@ -15,6 +15,20 @@ a Flask/JavaScript app, or a local AI interface—then becomes a tool I actually
 
 ## Featured projects
 
+### 🌱 [Glimmer Trail](https://github.com/bootloops/glimmer-trail) · [Play it](https://bootloops.github.io/glimmer-trail/)
+**A free, private, gentle learning game for children, built to teach kids how to learn.**
+
+Children follow a trail of short lessons across three regions, **Heart Cove** (feelings, kindness, gratitude), **Mind Meadow** (curiosity, memory, focus) and **Body Hills** (movement and rhythm). Stars reward effort, never speed, and there are no timers, lives or scores that go down. It grows with the child through three age groups: Seedlings (3–5), Sprouts (6–8) and Explorers (9+).
+
+- 🐾 **A pet to care for.** Feed, dress up and decorate with a pet, and explore its house, yard and pond.
+- 🧭 **Adventure levels.** An optional side-scrolling world where quests happen in the scenery, with seasons, swimming, secrets to find and a walking stick for touch screens.
+- 💻 **Code Trail.** Block-coding puzzles that grow from sequences to loops, conditions and debugging.
+- 🔥 **Glim the firefly.** A friendly guide with built-in help and read-aloud for early readers.
+- 🔒 **Private by design.** No accounts, ads, tracking or chat with strangers. Everything stays on the child's own device, and it works offline.
+- 🤖 **Local AI, with grown-ups in charge.** Optionally connect your own [Ollama](https://ollama.com) model to draft new activities, pet-store items and cheers. A grown-up reviews every idea, and nothing reaches a child without approval.
+
+Built with plain HTML, CSS and JavaScript as an installable web app, with no framework and no backend. It's an educational game, not a clinical or therapeutic tool.
+
 ### [Maker Command Center](https://github.com/bootloops/maker-command-center)
 A local-first command center for turning ideas into projects, builds, and experiments.
 It adds user-selected local AI analysis to help organize and reflect on maker work.
